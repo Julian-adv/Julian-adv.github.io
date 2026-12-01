@@ -19,7 +19,7 @@ Claude Desktop에 “Tripo Studio MCP 설치해 줘”라고 요청하면 됩니
 
 ![그림자 길드 활의 측면 원화](../../assets/blog/tripo-mcp-shadow-bow-concept.png)
 
-MCP를 설치한 후에는 원화 파일을 지정하고 Claude Code나 Codex에 “이 활을 3D 메시로 만들어 줘”라고 요청하면 됩니다. 에이전트가 MCP로 이미지를 Tripo에 보내고 완성된 모델을 받아옵니다. 아래는 이 원화 한 장으로 만든 [그림자 길드 활 GLB](/models/blog/shadow-guild-bow/source.glb)를 렌더링한 모습입니다. 프롬프트에서 폴리곤 수를 지정하지 않았더니 삼각형이 9,112개인 메시가 나왔습니다. 게임용 활 하나로는 다소 많은 편입니다.
+MCP를 설치한 후에는 원화 파일을 지정하고 Claude Code나 Codex에 “이 활을 3D 메시로 만들어 줘”라고 요청하면 됩니다. 에이전트가 MCP로 이미지를 Tripo에 보내고 완성된 모델을 받아옵니다. 아래는 이 원화 한 장으로 만든 그림자 길드 활 GLB를 렌더링한 모습입니다. 프롬프트에서 폴리곤 수를 지정하지 않았더니 삼각형이 9,112개인 메시가 나왔습니다. 게임용 활 하나로는 다소 많은 편입니다.
 
 ![Tripo가 생성한 활 메시의 측면 렌더](../../assets/blog/tripo-mcp-shadow-bow-model.png)
 
